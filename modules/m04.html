@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 04 · Equipo de Protección Personal — ESCALA</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/logo-symbol.png" type="image/png">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="../index.html">
+      <img class="symbol" src="../assets/logo-symbol.png" alt="ESCALA">
+      <img class="wordmark" src="../assets/logo-wordmark.png" alt="ESCALA">
+      <div class="nav__brand-divider"></div>
+      <span class="nav__course-label">Manual de Seguridad e Higiene</span>
+    </a>
+    <div class="nav__meta">Módulo 04 de 10</div>
+  </div>
+</nav>
+
+<!-- ========== HERO / INTRO ========== -->
+<header class="hero">
+  <div class="container">
+    <img src="../assets/logo-symbol.png" class="hero__sym" alt="">
+    <div class="hero__module-number reveal reveal-1">
+      <span class="num-label">Módulo</span>
+      <span class="num">04</span>
+      <span class="num-label">de 10</span>
+    </div>
+    <h1 class="hero__title reveal reveal-2" data-module-title></h1>
+    <p class="hero__lede reveal reveal-3" data-module-lede></p>
+
+    <div class="objectives reveal reveal-4">
+      <div class="objectives__label">Al terminar este módulo podrás</div>
+      <ol class="objectives__list" data-objectives></ol>
+    </div>
+  </div>
+</header>
+
+<!-- ========== CONTENIDO ========== -->
+<main>
+  <section class="section" id="contenido">
+    <div class="container">
+      <div class="section__eyebrow">Contenido</div>
+      <h2 class="section__title">Conceptos clave</h2>
+      <p class="section__intro">Revisa los conceptos del módulo. Cada bloque corresponde a una regla o sección del manual aplicable a tu trabajo en obra.</p>
+      <div class="prose" data-content></div>
+    </div>
+  </section>
+
+  <!-- ========== CASO PRÁCTICO ========== -->
+  <section class="section" id="caso">
+    <div class="container">
+      <div class="section__eyebrow">Caso práctico</div>
+      <h2 class="section__title">Aplicación en obra</h2>
+      <div class="caso">
+        <div class="caso__eyebrow">Escenario</div>
+        <h3 class="caso__title" data-caso-title></h3>
+        <p class="caso__scenario" data-caso-scenario></p>
+        <p class="caso__question" data-caso-question></p>
+        <div class="caso__options" data-caso-options></div>
+        <div class="caso__feedback">
+          <strong>Retroalimentación</strong>
+          <div class="caso__feedback-body"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXAMEN ========== -->
+  <section class="section" id="examen">
+    <div class="container">
+      <div class="section__eyebrow">Examen del módulo</div>
+      <h2 class="section__title">Evalúa tu comprensión</h2>
+      <p class="section__intro">15 preguntas (opción múltiple y verdadero/falso). Calificación mínima aprobatoria: 70%. Puedes repetir el módulo si reprueba.</p>
+
+      <div class="quiz">
+        <div class="quiz__progress">
+          <span class="quiz__progress-label">Avance</span>
+          <span class="quiz__progress-count"><span class="current" data-quiz-current>01</span> / <span class="total" data-quiz-total>15</span></span>
+        </div>
+
+        <div data-quiz-questions></div>
+
+        <div class="quiz__nav">
+          <button type="button" class="btn btn--ghost" data-quiz-prev>← Anterior</button>
+          <button type="button" class="btn btn--primary" data-quiz-next>Siguiente →</button>
+          <button type="button" class="btn btn--dark hidden" data-quiz-submit>Enviar examen</button>
+        </div>
+      </div>
+
+      <!-- ========== RESULTADOS ========== -->
+      <div class="results">
+        <div class="results__head">
+          <div class="score-circle">
+            <svg width="160" height="160" viewBox="0 0 160 160">
+              <circle class="score-circle__track" cx="80" cy="80" r="70"/>
+              <circle class="score-circle__bar" cx="80" cy="80" r="70" stroke-dasharray="439.82" stroke-dashoffset="439.82"/>
+            </svg>
+            <div class="score-circle__value">0<small>/100</small></div>
+          </div>
+          <div>
+            <div class="results__summary-label">Resultado del módulo</div>
+            <div class="results__verdict">Módulo <em>evaluado</em></div>
+            <div class="results__summary muted" data-results-summary></div>
+            <div class="results__stats">
+              <div>
+                <div class="results__stat-label">Correctas</div>
+                <div class="results__stat-value"><span data-stat-correct>0</span> / <span data-stat-total>15</span></div>
+              </div>
+              <div>
+                <div class="results__stat-label">Mínimo aprobatorio</div>
+                <div class="results__stat-value">70%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review">
+          <div class="review__head">
+            <div class="review__title">Revisión de respuestas</div>
+          </div>
+          <div data-review-list></div>
+        </div>
+
+        <div class="results__actions">
+          <button type="button" class="btn btn--ghost hidden" data-retry>↩ Repetir Módulo</button>
+          <button type="button" class="btn btn--primary hidden" data-finish-course>Finalizar Curso ✓</button>
+        </div>
+
+        <div class="close-msg" data-close-msg>
+          El curso ha sido completado. Puedes cerrar esta ventana manualmente.
+        </div>
+
+        <div class="scorm-panel">
+          <div class="scorm-panel__dot" data-scorm-dot></div>
+          <div class="scorm-panel__label" data-scorm-label>SCORM</div>
+        </div>
+      </div>
+
+      <div class="quiz__nav" style="margin-top: 48px;">
+        <a class="btn btn--ghost" href="m03.html">← Módulo 03</a>
+        <a class="btn btn--primary" href="m05.html">Módulo 05 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <img src="../assets/logo-wordmark.png" alt="ESCALA">
+    </div>
+    <div class="footer__copy">
+      Manual de Seguridad e Higiene ESCALA · Curso interactivo<br>
+      <em>Experiencia que construye confianza.</em>
+    </div>
+  </div>
+</footer>
+
+<!-- Datos del módulo y lógica -->
+<script src="../assets/modules-data.js"></script>
+<script>
+  // Tomar este módulo y exponer como MODULE_DATA
+  (function() {
+    var all = window.COURSE_MODULES || [];
+    var data = all.find(function(m) { return m.id === "m04"; });
+    if (!data) {
+      console.error("Módulo no encontrado: m04");
+      return;
+    }
+    window.MODULE_DATA = data;
+
+    // Hidratar UI estática con datos
+    document.addEventListener("DOMContentLoaded", function() {
+      var titleEl = document.querySelector("[data-module-title]");
+      var ledeEl = document.querySelector("[data-module-lede]");
+      var objsEl = document.querySelector("[data-objectives]");
+      var contentEl = document.querySelector("[data-content]");
+
+      if (titleEl) titleEl.innerHTML = data.title;
+      if (ledeEl) ledeEl.textContent = data.lede;
+      if (objsEl) {
+        objsEl.innerHTML = (data.objectives || []).map(function(o) {
+          return "<li>" + o + "</li>";
+        }).join("");
+      }
+      if (contentEl) contentEl.innerHTML = data.content;
+
+      // Caso
+      var caso = data.caso || {};
+      var casoTitle = document.querySelector("[data-caso-title]");
+      var casoScn = document.querySelector("[data-caso-scenario]");
+      var casoQ = document.querySelector("[data-caso-question]");
+      var casoOpts = document.querySelector("[data-caso-options]");
+      if (casoTitle) casoTitle.innerHTML = caso.title || "";
+      if (casoScn) casoScn.textContent = caso.scenario || "";
+      if (casoQ) casoQ.textContent = caso.question || "";
+      if (casoOpts) {
+        var letters = ["A", "B", "C", "D"];
+        casoOpts.innerHTML = (caso.options || []).map(function(opt, i) {
+          return '<button type="button" class="caso__option" data-option="' + i + '">' +
+                   '<span class="caso__option-letter">' + letters[i] + '</span>' +
+                   '<span>' + opt + '</span>' +
+                 '</button>';
+        }).join("");
+      }
+    });
+  })();
+</script>
+<script src="../assets/scorm.js"></script>
+<script src="../assets/module.js"></script>
+</body>
+</html>
